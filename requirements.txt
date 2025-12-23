@@ -44,7 +44,7 @@ jsonpatch==1.33
 jsonpointer==2.4
 langchain==0.1.20
 langchain-community==0.0.38
-langchain-core==0.1.52
+langchain-core==0.3.81
 langchain-google-genai==1.0.3
 langchain-google-vertexai==1.0.3
 langchain-text-splitters==0.0.1
