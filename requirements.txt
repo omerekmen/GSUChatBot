@@ -51,7 +51,7 @@ langchain-text-splitters==0.0.1
 langsmith==0.1.57
 markdown-it-py==3.0.0
 MarkupSafe==2.1.5
-marshmallow==3.21.2
+marshmallow==3.26.2
 mdurl==0.1.2
 mpmath==1.3.0
 multidict==6.0.5
