@@ -110,5 +110,5 @@ types-requests==2.31.0.20240406
 typing-inspect==0.9.0
 typing_extensions==4.11.0
 uritemplate==4.1.1
-urllib3==2.2.1
+urllib3==2.6.3
 yarl==1.9.4
