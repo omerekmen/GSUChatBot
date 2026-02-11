@@ -73,7 +73,7 @@ nvidia-nvjitlink-cu12==12.4.127
 nvidia-nvtx-cu12==12.1.105
 orjson==3.10.3
 packaging==23.2
-pillow==10.3.0
+pillow==12.1.1
 proto-plus==1.23.0
 protobuf==4.25.3
 pyasn1==0.6.0
