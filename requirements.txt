@@ -96,7 +96,7 @@ sentence-transformers==2.7.0
 shapely==2.0.4
 six==1.16.0
 SQLAlchemy==2.0.30
-sqlparse==0.5.0
+sqlparse==0.5.4
 sympy==1.12
 tenacity==8.3.0
 threadpoolctl==3.5.0
