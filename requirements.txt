@@ -71,7 +71,7 @@ nvidia-cusparse-cu12==12.1.0.106
 nvidia-nccl-cu12==2.20.5
 nvidia-nvjitlink-cu12==12.4.127
 nvidia-nvtx-cu12==12.1.105
-orjson==3.10.3
+orjson==3.11.6
 packaging==23.2
 pillow==10.3.0
 proto-plus==1.23.0
