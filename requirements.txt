@@ -76,7 +76,7 @@ packaging==23.2
 pillow==10.3.0
 proto-plus==1.23.0
 protobuf==4.25.3
-pyasn1==0.6.0
+pyasn1==0.6.3
 pyasn1_modules==0.4.0
 pydantic==1.10.8
 Pygments==2.18.0
